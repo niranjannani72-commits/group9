@@ -1,0 +1,16 @@
+.env
+.env.*
+!.env.example
+firebase-service-account.json
+*.db
+backend/api/faces/
+backend/api/debug_captures/
+backend/api/uploads/
+backend/api/venv/
+frontend/node_modules/
+frontend/.next/
+
+__pycache__/
+*.py[cod]
+
+backend/api/test_eth.py
